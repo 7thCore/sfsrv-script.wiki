@@ -1,0 +1,23 @@
+# Update 2022-11-13
+
+- Fixed services not stopping the server gracefully
+
+-------------------------
+
+# Update 2022-11-13
+
+- Fixed services not stopping the server gracefully
+
+-------------------------
+
+# Update 2022-11-11
+
+- Fixed service files not using evironmental variables
+
+-------------------------
+
+# Update 2022-11-11
+
+- Initial build
+
+-------------------------
