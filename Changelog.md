@@ -1,3 +1,9 @@
+# Update 2022-12-08
+
+- Fixed timer services
+
+-------------------------
+
 # Update 2022-11-14
 
 - Fixed systemd services
